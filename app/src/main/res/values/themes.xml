@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.WeprozLauncher" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#1A3D7C</item>
+        <item name="colorPrimaryDark">#0D1B3E</item>
+        <item name="colorAccent">#FFFFFF</item>
+    </style>
+
+    <style name="WallpaperTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+</resources>

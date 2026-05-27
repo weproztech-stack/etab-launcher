@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WeprozLauncher</string>
+
+    <string name="admin_description">e-Tab Device Management for Student Security</string>
+
+    <string name="locked_message">Device is Locked!</string>
+    <string name="installing_message">Wait, app is still installing...</string>
+</resources>
